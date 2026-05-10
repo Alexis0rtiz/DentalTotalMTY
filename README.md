@@ -36,8 +36,6 @@ El sistema se basa en una arquitectura móvil (Cliente-Servidor) orientada a ser
 - [Contribución](#contribución)
 - [Roadmap](#roadmap)
 
-*(Para más detalles, consulta la [Wiki del repositorio en GitHub](https://github.com/) o nuestra [documentación en ReadTheDocs](#)).*
-
 ---
 
 ## Requerimientos
